@@ -1,6 +1,8 @@
 # Quản trị danh mục
 
-Trang README và giao diện index.html là bản chụp dữ liệu công khai ngày 30/12/2026. Không đưa dữ liệu riêng tư vào kho này. Khi sửa catalog.json, cần cập nhật cả bảng README và mảng data, groups cùng số tổng trong index.html.
+GitHub Actions chạy theo lịch 6 giờ một lần (phút 23, giờ UTC 00, 06, 12, 18), có thể trễ theo tải của GitHub. Chạy thủ công qua [Actions → Refresh public catalog](https://github.com/adminvsrm/dashboard/actions/workflows/sync.yml) → Run workflow. Cần cho phép Actions và cho phép bot ghi vào main. Nếu không có thay đổi sẽ không tạo commit.
+
+Chạy `python3 sync.py` để dựng lại HTML, README và CSV ngoại tuyến. Dùng `python3 sync.py --refresh` để lấy danh sách công khai. Tệp catalog.json lưu mô tả tiếng Việt (description), Anh (en), Trung giản thể (zh). Với kho mới, hệ thống dùng mô tả gốc hoặc nhãn chờ biên tập. Thêm bản dịch bằng cách cập nhật các trường trên. Đặt group để sửa nhóm chính và tags (mảng gồm OSINT, Red Team, PoC/Pentest) để thay thế lựa chọn tự động. Khi kho đổi tên lần đầu trước khi có ID, cần kiểm tra lại mô tả. Kho chuyển riêng tư hoặc bị xóa sẽ rời danh mục sau khi cập nhật thành công. Bản tải ngoại tuyến giữ dữ liệu tại thời điểm tải.
 
 ## Trang web
 
@@ -17,3 +19,4 @@ python cap_nhat.py
 ```
 
 Lệnh trên chỉ xem trước. Để áp dụng, chạy `python cap_nhat.py --apply`. Chương trình lưu mô tả cũ và mới vào thư mục cá nhân trước khi ghi. Nếu GitHub ngắt giữa chừng, kiểm tra thông báo rồi chạy lại để tiếp tục với các kho còn thiếu.
+
