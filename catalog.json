@@ -1251,6 +1251,18 @@
     "topics": []
   },
   {
+    "name": "handbot",
+    "id": 1517734404,
+    "topics": [],
+    "language": "Python",
+    "stars": 0,
+    "archived": false,
+    "group": "Phát triển phần mềm",
+    "description": "",
+    "original": "",
+    "parent": "declare-lab/nora"
+  },
+  {
     "name": "HanziGen",
     "group": "Hình ảnh và âm thanh",
     "description": "Dùng học sâu để hoàn thiện hình dạng chữ Hán.",
@@ -1548,6 +1560,18 @@
     "zh": "精简字节对编码",
     "id": 1042526678,
     "topics": []
+  },
+  {
+    "name": "minhdidau",
+    "id": 1517709244,
+    "topics": [],
+    "language": "HTML",
+    "stars": 0,
+    "archived": false,
+    "group": "Phát triển phần mềm",
+    "description": "",
+    "original": "",
+    "parent": null
   },
   {
     "name": "nanochat",

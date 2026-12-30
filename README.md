@@ -1,6 +1,6 @@
 <img src="cover.svg" width="100%" alt="adminvsrm / OSINT · Red Team · PoC/Pentest">
 
-**195 kho công khai**　·　54 độc lập　·　141 bản fork　·　12 nhóm　·　3 chuyên đề
+**197 kho công khai**　·　55 độc lập　·　142 bản fork　·　12 nhóm　·　3 chuyên đề
 
 [**Tải dashboard · Download · 下载**](https://github.com/adminvsrm/dashboard/raw/refs/heads/main/index.html)　 /　[CSV](danh-muc.csv)　 /　[JSON](catalog.json)　 /　[Đồng bộ](.github/workflows/sync.yml)　 /　[Quản trị](QUAN-TRI.md)
 
@@ -30,9 +30,9 @@ Các chuyên đề có thể trùng nhau. Mỗi kho chỉ được tính một l
 |[Hình ảnh và âm thanh · Image & audio · 图像与音频](#nhom-7)|15|4|11|
 |[Chuỗi khối và tài chính · Blockchain & finance · 区块链与金融](#nhom-8)|21|10|11|
 |[An toàn thông tin · Security · 信息安全](#nhom-9)|14|1|13|
-|[Phát triển phần mềm · Development · 软件开发](#nhom-10)|16|5|11|
+|[Phát triển phần mềm · Development · 软件开发](#nhom-10)|18|6|12|
 |[Hồ sơ và cộng đồng · Profiles & community · 个人主页与社区](#nhom-11)|10|7|3|
-|**Σ**|**195**|**54**|**141**|
+|**Σ**|**197**|**55**|**142**|
 
 Độc lập chỉ trạng thái không phải fork trên GitHub. Các bài thực hành bảo mật dành cho môi trường được cấp phép.
 
@@ -309,9 +309,11 @@ Các chuyên đề có thể trùng nhau. Mỗi kho chỉ được tính một l
 |[compile](https://github.com/adminvsrm/compile)|Dự án JavaScript về biên dịch.<br>JavaScript compiler project<br>JavaScript 编译项目|—|
 |[dashboard](https://github.com/adminvsrm/dashboard)|Danh mục mã nguồn ba ngôn ngữ với bộ lọc và thống kê.<br>Trilingual repository catalog with search and filters<br>支持搜索和筛选的三语仓库目录|—|
 |[dynamic-link](https://github.com/adminvsrm/dynamic-link)|Xử lý liên kết động cho ứng dụng mà không cần Firebase.<br>Dynamic application links without Firebase<br>无需 Firebase 的应用动态链接|[tinyhref/dynamic-link](https://github.com/tinyhref/dynamic-link)|
+|[handbot](https://github.com/adminvsrm/handbot)|—|[declare-lab/nora](https://github.com/declare-lab/nora)|
 |[Hexo](https://github.com/adminvsrm/Hexo)|Tài nguyên giao diện cho trang tĩnh dùng Hexo.<br>Hexo site themes<br>Hexo 网站主题|—|
 |[hyperboria](https://github.com/adminvsrm/hyperboria)|Phiên bản phát triển đầu tiên của dự án Nexus.<br>Early Nexus development release<br>Nexus 早期开发版本|[nexus-stc/hyperboria](https://github.com/nexus-stc/hyperboria)|
 |[Leak-Of-The-full-source-code-of-Anthropic-s-Claude-Code-CLI](https://github.com/adminvsrm/Leak-Of-The-full-source-code-of-Anthropic-s-Claude-Code-CLI)|Kho tự giới thiệu là mã nguồn Claude Code CLI bị rò rỉ, chưa xác minh nguồn gốc.<br>Unverified Claude Code CLI source claim<br>未经证实的 Claude Code CLI 源码声明|[yueker/Leak-Of-The-full-source-code-of-Anthropic-s-Claude-Code-CLI](https://github.com/yueker/Leak-Of-The-full-source-code-of-Anthropic-s-Claude-Code-CLI)|
+|[minhdidau](https://github.com/adminvsrm/minhdidau)|—|—|
 |[nport](https://github.com/adminvsrm/nport)|Tạo đường hầm mạng để truy cập dịch vụ đang chạy cục bộ.<br>Network tunnels for local services<br>本地服务网络隧道|[tuanngocptn/nport](https://github.com/tuanngocptn/nport)|
 |[overtype](https://github.com/adminvsrm/overtype)|Trình soạn thảo Markdown gọn nhẹ dùng vùng nhập văn bản.<br>Lightweight Markdown editor<br>轻量级 Markdown 编辑器|[panphora/overtype](https://github.com/panphora/overtype)|
 |[p2lan-transfer](https://github.com/adminvsrm/p2lan-transfer)|Truyền tệp trực tiếp qua mạng nội bộ mà không cần máy chủ riêng.<br>Local network file transfers<br>局域网文件传输|[tronadev/p2lan](https://github.com/tronadev/p2lan)|
