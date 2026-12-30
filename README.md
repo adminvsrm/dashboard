@@ -177,8 +177,8 @@ Các chuyên đề có thể trùng nhau. Mỗi kho chỉ được tính một l
 |[auto-academic-paper-generation](https://github.com/adminvsrm/auto-academic-paper-generation)|Thử nghiệm tạo bài báo học thuật giả lập bằng AI.<br>Simulated academic papers<br>模拟学术论文|[inzva/fake-academic-paper-generation](https://github.com/inzva/fake-academic-paper-generation)|
 |[AutoResearchClaw](https://github.com/adminvsrm/AutoResearchClaw)|Trợ lý nghiên cứu tự động từ ý tưởng đến bản thảo.<br>Research assistant from idea to draft<br>从构思到初稿的研究助手|[aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw)|
 |[deepai-book](https://github.com/adminvsrm/deepai-book)|Dự án sách cộng đồng Việt Nam về thực hành thuật toán học máy.<br>Vietnamese community AI book<br>越南语社区人工智能书籍|—|
-|[FreeTextbooksSpringer](https://github.com/adminvsrm/FreeTextbooksSpringer)|Trang tổng hợp giáo trình miễn phí từ Springer.<br>Free Springer textbooks<br>免费施普林格教材|—|
 |[Free_textbooks_Springer](https://github.com/adminvsrm/Free_textbooks_Springer)|Phiên bản danh mục giáo trình Springer viết bằng HTML.<br>Springer textbook directory<br>施普林格教材索引|—|
+|[FreeTextbooksSpringer](https://github.com/adminvsrm/FreeTextbooksSpringer)|Trang tổng hợp giáo trình miễn phí từ Springer.<br>Free Springer textbooks<br>免费施普林格教材|—|
 |[GenAI_Papers](https://github.com/adminvsrm/GenAI_Papers)|Tuyển tập công trình nghiên cứu về AI tạo sinh.<br>Generative AI papers<br>生成式 AI 论文|[kevinknights29/GenAI_Papers](https://github.com/kevinknights29/GenAI_Papers)|
 |[Kosmos](https://github.com/adminvsrm/Kosmos)|Triển khai trợ lý AI Kosmos cho khám phá khoa học tự động.<br>Kosmos scientific discovery assistant<br>Kosmos 科学发现助手|[jimmc414/Kosmos](https://github.com/jimmc414/Kosmos)|
 |[luyenthiTA](https://github.com/adminvsrm/luyenthiTA)|Ứng dụng web luyện thi tiếng Anh.<br>English exam practice<br>英语考试练习|—|
@@ -238,8 +238,8 @@ Các chuyên đề có thể trùng nhau. Mỗi kho chỉ được tính một l
 |[RealtimeVoiceChat](https://github.com/adminvsrm/RealtimeVoiceChat)|Hội thoại trực tiếp với AI bằng giọng nói.<br>Real-time AI voice chat<br>实时 AI 语音对话|[KoljaB/RealtimeVoiceChat](https://github.com/KoljaB/RealtimeVoiceChat)|
 |[search-photos-by-model-tool](https://github.com/adminvsrm/search-photos-by-model-tool)|Tìm ảnh tham khảo theo mô hình trực quan.<br>Visual reference image search<br>视觉参考图检索|[x6ud/search-photos-by-model-tool](https://github.com/x6ud/search-photos-by-model-tool)|
 |[Voice-Cloning](https://github.com/adminvsrm/Voice-Cloning)|Mã Python thử nghiệm tổng hợp giọng nói theo mẫu.<br>Python speech synthesis experiments<br>Python 语音合成实验|—|
-|[voicebox](https://github.com/adminvsrm/voicebox)|Môi trường tổng hợp giọng nói nguồn mở dựa trên Qwen3-TTS.<br>Open speech synthesis environment<br>开源语音合成环境|[jamiepine/voicebox](https://github.com/jamiepine/voicebox)|
 |[Voice_Cloning](https://github.com/adminvsrm/Voice_Cloning)|Phiên bản dự án mô phỏng giọng nói viết bằng Python.<br>Python voice simulation<br>Python 声音模拟|—|
+|[voicebox](https://github.com/adminvsrm/voicebox)|Môi trường tổng hợp giọng nói nguồn mở dựa trên Qwen3-TTS.<br>Open speech synthesis environment<br>开源语音合成环境|[jamiepine/voicebox](https://github.com/jamiepine/voicebox)|
 |[WannaCut](https://github.com/adminvsrm/WannaCut)|Phần mềm dựng và biên tập video nguồn mở cho Linux.<br>Open video editor for Linux<br>Linux 开源视频编辑器|[ter-9001/WannaCut](https://github.com/ter-9001/WannaCut)|
 
 <a name="nhom-8"></a>
@@ -251,8 +251,8 @@ Các chuyên đề có thể trùng nhau. Mỗi kho chỉ được tính một l
 |Kho · Repo · 仓库|Việt · English · 简体中文|Nguồn · Source · 来源|
 |:--|:--|:--|
 |[101-root-cause-analysis-of-past-DeFi-hacked-incidents](https://github.com/adminvsrm/101-root-cause-analysis-of-past-DeFi-hacked-incidents)|Phân tích nguyên nhân các sự cố tài chính phi tập trung bằng Foundry.<br>DeFi incident analysis<br>DeFi 事件分析|[SunWeb3Sec/DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs)|
-|[AaveFlashLoan](https://github.com/adminvsrm/AaveFlashLoan)|Hợp đồng Solidity thử nghiệm khoản vay nhanh trên Aave.<br>Aave flash loan contracts<br>Aave 闪电贷合约|—|
 |[AAVE_FlashLoans](https://github.com/adminvsrm/AAVE_FlashLoans)|Sổ tay tính toán minh họa khoản vay nhanh trên Aave.<br>Aave flash loan notebook<br>Aave 闪电贷笔记本|—|
+|[AaveFlashLoan](https://github.com/adminvsrm/AaveFlashLoan)|Hợp đồng Solidity thử nghiệm khoản vay nhanh trên Aave.<br>Aave flash loan contracts<br>Aave 闪电贷合约|—|
 |[bilachain](https://github.com/adminvsrm/bilachain)|Cấu hình mạng thử nghiệm Sepolia và Bepolia.<br>Sepolia and Bepolia network settings<br>Sepolia 和 Bepolia 测试网配置|[eth-clients/sepolia](https://github.com/eth-clients/sepolia)|
 |[EIP_7702](https://github.com/adminvsrm/EIP_7702)|Tuyển tập tài liệu về đề xuất EIP-7702 và tài khoản Ethereum.<br>EIP-7702 account resources<br>EIP-7702 账户资料|[fireblocks-labs/awesome-eip-7702](https://github.com/fireblocks-labs/awesome-eip-7702)|
 |[Ethereum-honey-pot](https://github.com/adminvsrm/Ethereum-honey-pot)|Dự án nghiên cứu bẫy giao dịch trên Ethereum.<br>Ethereum transaction risk research<br>以太坊交易风险研究|[jeremyfritzen/Ethereum-honey-pot](https://github.com/jeremyfritzen/Ethereum-honey-pot)|
@@ -332,9 +332,9 @@ Các chuyên đề có thể trùng nhau. Mỗi kho chỉ được tính một l
 |[CV](https://github.com/adminvsrm/CV)|Tài liệu về hồ sơ nghề nghiệp.<br>Professional résumé resources<br>个人简历资料|—|
 |[CV1](https://github.com/adminvsrm/CV1)|Mẫu hồ sơ cá nhân trên web, phiên bản 1.<br>Web résumé template 1<br>网页简历模板一|—|
 |[CV2](https://github.com/adminvsrm/CV2)|Mẫu hồ sơ cá nhân trên web, phiên bản 2.<br>Web résumé template 2<br>网页简历模板二|—|
+|[cv_long](https://github.com/adminvsrm/cv_long)|Mã nguồn TeX dùng trình bày lý lịch cá nhân.<br>TeX résumé source<br>TeX 简历源文件|—|
 |[cvgen](https://github.com/adminvsrm/cvgen)|Tạo hồ sơ nghề nghiệp từ dữ liệu JSON ngay trên máy.<br>Local résumé generation from JSON<br>从 JSON 本地生成简历|[CymbolTech/cvgen](https://github.com/CymbolTech/cvgen)|
 |[cvlongngo](https://github.com/adminvsrm/cvlongngo)|Mẫu trang cá nhân học thuật dùng Jekyll, thích ứng với màn hình di động.<br>Responsive academic Jekyll site<br>响应式 Jekyll 学术网站|[alshedivat/al-folio](https://github.com/alshedivat/al-folio)|
-|[cv_long](https://github.com/adminvsrm/cv_long)|Mã nguồn TeX dùng trình bày lý lịch cá nhân.<br>TeX résumé source<br>TeX 简历源文件|—|
 |[Freelancer](https://github.com/adminvsrm/Freelancer)|Tài nguyên về công việc tự do.<br>Freelance resources<br>自由职业资料|—|
 |[Giaitriviet](https://github.com/adminvsrm/Giaitriviet)|Bộ sưu tập nội dung giải trí tiếng Việt.<br>Vietnamese entertainment collection<br>越南语娱乐内容集|[KevinNitroG/Entertainment](https://github.com/KevinNitroG/Entertainment)|
 |[GroupFB](https://github.com/adminvsrm/GroupFB)|Danh sách diễn đàn và cộng đồng nghiên cứu khoa học.<br>Scientific forums and communities<br>科研论坛与社区|—|
