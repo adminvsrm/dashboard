@@ -1,0 +1,28 @@
+name: Refresh public catalog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+concurrency: public-catalog
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Refresh public repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f sync.py || exit 0
+          python3 sync.py --refresh
+          git add README.md catalog.json danh-muc.csv index.html
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public repository catalog'
+          git push origin HEAD:main
