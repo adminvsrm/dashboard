@@ -1,5 +1,8 @@
 name: Refresh public catalog
 on:
+  push:
+    branches: [main]
+    paths: ['sync.py', 'template.html', 'cover.svg', '.github/workflows/sync.yml']
   workflow_dispatch:
   schedule:
     - cron: '23 */6 * * *'
@@ -18,7 +21,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          test -f sync.py || exit 0
           python3 sync.py --refresh
           git add README.md catalog.json danh-muc.csv index.html
           git diff --cached --quiet && exit 0
