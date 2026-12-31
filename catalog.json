@@ -1938,6 +1938,18 @@
     "topics": []
   },
   {
+    "name": "quanlyhoso",
+    "id": 1519255002,
+    "topics": [],
+    "language": "HTML",
+    "stars": 0,
+    "archived": false,
+    "group": "Phát triển phần mềm",
+    "description": "",
+    "original": "",
+    "parent": null
+  },
+  {
     "name": "R-S-Z-Signatures-ECDSA-",
     "group": "An toàn thông tin",
     "description": "Tài liệu về các thành phần chữ ký số trong giao dịch chuỗi khối.",

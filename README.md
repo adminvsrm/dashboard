@@ -1,6 +1,6 @@
 <img src="cover.svg" width="100%" alt="adminvsrm / OSINT · Red Team · PoC/Pentest">
 
-**197 kho công khai**　·　55 độc lập　·　142 bản fork　·　12 nhóm　·　3 chuyên đề
+**198 kho công khai**　·　56 độc lập　·　142 bản fork　·　12 nhóm　·　3 chuyên đề
 
 [**Tải dashboard · Download · 下载**](https://github.com/adminvsrm/dashboard/raw/refs/heads/main/index.html)　 /　[CSV](danh-muc.csv)　 /　[JSON](catalog.json)　 /　[Đồng bộ](.github/workflows/sync.yml)　 /　[Quản trị](QUAN-TRI.md)
 
@@ -30,9 +30,9 @@ Các chuyên đề có thể trùng nhau. Mỗi kho chỉ được tính một l
 |[Hình ảnh và âm thanh · Image & audio · 图像与音频](#nhom-7)|15|4|11|
 |[Chuỗi khối và tài chính · Blockchain & finance · 区块链与金融](#nhom-8)|21|10|11|
 |[An toàn thông tin · Security · 信息安全](#nhom-9)|14|1|13|
-|[Phát triển phần mềm · Development · 软件开发](#nhom-10)|18|6|12|
+|[Phát triển phần mềm · Development · 软件开发](#nhom-10)|19|7|12|
 |[Hồ sơ và cộng đồng · Profiles & community · 个人主页与社区](#nhom-11)|10|7|3|
-|**Σ**|**197**|**55**|**142**|
+|**Σ**|**198**|**56**|**142**|
 
 Độc lập chỉ trạng thái không phải fork trên GitHub. Các bài thực hành bảo mật dành cho môi trường được cấp phép.
 
@@ -317,6 +317,7 @@ Các chuyên đề có thể trùng nhau. Mỗi kho chỉ được tính một l
 |[nport](https://github.com/adminvsrm/nport)|Tạo đường hầm mạng để truy cập dịch vụ đang chạy cục bộ.<br>Network tunnels for local services<br>本地服务网络隧道|[tuanngocptn/nport](https://github.com/tuanngocptn/nport)|
 |[overtype](https://github.com/adminvsrm/overtype)|Trình soạn thảo Markdown gọn nhẹ dùng vùng nhập văn bản.<br>Lightweight Markdown editor<br>轻量级 Markdown 编辑器|[panphora/overtype](https://github.com/panphora/overtype)|
 |[p2lan-transfer](https://github.com/adminvsrm/p2lan-transfer)|Truyền tệp trực tiếp qua mạng nội bộ mà không cần máy chủ riêng.<br>Local network file transfers<br>局域网文件传输|[tronadev/p2lan](https://github.com/tronadev/p2lan)|
+|[quanlyhoso](https://github.com/adminvsrm/quanlyhoso)|—|—|
 |[simplex-chat](https://github.com/adminvsrm/simplex-chat)|Hệ thống nhắn tin chú trọng quyền riêng tư, không dùng mã định danh người dùng.<br>Privacy-focused messaging<br>注重隐私的即时通信|[simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat)|
 |[taskdog](https://github.com/adminvsrm/taskdog)|Quản lý công việc và tối ưu lịch trình trên dòng lệnh.<br>Command-line task scheduling<br>命令行任务调度|[Kohei-Wada/taskdog](https://github.com/Kohei-Wada/taskdog)|
 |[tgbot-verify](https://github.com/adminvsrm/tgbot-verify)|Chương trình Telegram hỗ trợ quy trình xác minh tư cách học sinh và giáo viên.<br>Telegram verification workflow<br>Telegram 验证流程|[PastKing/tgbot-verify](https://github.com/PastKing/tgbot-verify)|
